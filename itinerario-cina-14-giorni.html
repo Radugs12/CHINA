@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cina classica e autentica · 14 giorni — Itinerario di gruppo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#faf6ee; --card:#ffffff; --ink:#1b1d22; --ink-soft:#444852; --muted:#6f7480;
+    --red:#b93a2b; --red-soft:#f6e4e0; --gold:#c8963e; --gold-soft:#f7eedd;
+    --jade:#2e6b5a; --jade-soft:#e2efe9; --line:#e8e1d3;
+    --shadow:0 12px 34px rgba(27,29,34,.10);
+    --radius:20px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.62;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  .zh{font-family:"Noto Serif SC","Songti SC",serif;font-weight:600}
+  .wrap{width:min(1160px,92vw);margin:0 auto}
+  section{padding:clamp(56px,8vw,104px) 0}
+  h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:700;line-height:1.12;margin:0}
+  h2{font-size:clamp(1.9rem,3.6vw,2.8rem);letter-spacing:-.01em}
+  h3{font-size:1.28rem;letter-spacing:-.01em}
+  .kicker{display:inline-flex;align-items:center;gap:10px;font-size:.76rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+  .kicker::before{content:"";width:26px;height:2px;background:var(--gold)}
+  .lead{color:var(--ink-soft);max-width:60ch;font-size:1.05rem}
+  .sec-head{margin-bottom:clamp(28px,4vw,46px)}
+  .sec-head h2{margin:12px 0 10px}
+
+  /* ---------- HERO ---------- */
+  .hero{position:relative;min-height:94vh;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;
+        background:url("img/mutianyu.jpg") center 38%/cover no-repeat;}
+  .hero::before{content:"";position:absolute;inset:0;background:
+      linear-gradient(180deg,rgba(12,14,18,.55) 0%,rgba(12,14,18,.18) 34%,rgba(12,14,18,.42) 62%,rgba(12,14,18,.9) 100%);}
+  .hero-top{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;
+            padding:clamp(18px,3vw,30px) 0;z-index:2}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.06em;font-size:.9rem;text-transform:uppercase}
+  .seal{width:42px;height:42px;border-radius:10px;background:var(--red);display:grid;place-items:center;font-size:1.25rem;color:#fff;
+        box-shadow:0 6px 18px rgba(0,0,0,.35);font-family:"Noto Serif SC",serif}
+  .hero-inner{position:relative;z-index:2;padding-bottom:clamp(54px,9vh,110px)}
+  .hero .kicker{color:#f3d9a4}
+  .hero .kicker::before{background:#f3d9a4}
+  .hero h1{font-size:clamp(2.7rem,6.6vw,5.4rem);letter-spacing:-.02em;margin:16px 0 8px;font-weight:800;
+           text-wrap:balance;text-shadow:0 4px 30px rgba(0,0,0,.35)}
+  .hero h1 em{font-style:italic;font-weight:500;color:#f3d9a4}
+  .hero p.sub{font-size:clamp(1.02rem,1.6vw,1.22rem);max-width:62ch;color:rgba(255,255,255,.92);margin:14px 0 26px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+  .chip{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border-radius:999px;font-size:.86rem;font-weight:600;
+        background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(6px);color:#fff}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:999px;font-weight:700;font-size:.92rem;
+       text-decoration:none;transition:transform .2s ease, box-shadow .2s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-solid{background:var(--red);color:#fff;box-shadow:0 10px 26px rgba(185,58,43,.45)}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+  .scroll-hint{position:absolute;right:clamp(16px,4vw,46px);bottom:26px;z-index:2;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;
+               color:rgba(255,255,255,.75);writing-mode:vertical-rl;display:flex;align-items:center;gap:10px}
+  .scroll-hint::after{content:"";width:1px;height:46px;background:linear-gradient(#fff,rgba(255,255,255,0))}
+
+  /* ---------- NAV ---------- */
+  .toc{position:sticky;top:0;z-index:50;background:rgba(250,246,238,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .toc-in{display:flex;gap:6px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
+  .toc-in::-webkit-scrollbar{display:none}
+  .toc a{white-space:nowrap;padding:8px 14px;border-radius:999px;font-size:.83rem;font-weight:600;color:var(--ink-soft);text-decoration:none;transition:background .2s,color .2s}
+  .toc a:hover{background:var(--gold-soft);color:var(--ink)}
+
+  /* ---------- ROUTE ---------- */
+  .route{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;gap:10px;align-items:stretch}
+  .stop{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+  .stop::after{content:attr(data-zh);position:absolute;right:-4px;bottom:-18px;font-family:"Noto Serif SC",serif;font-size:4.6rem;color:rgba(200,150,62,.14);line-height:1;pointer-events:none}
+  .stop .n{display:inline-flex;align-items:center;justify-content:center;min-width:54px;height:54px;border-radius:50%;font-weight:800;font-size:1.15rem;background:var(--red-soft);color:var(--red);margin-bottom:14px}
+  .stop small{display:block;text-transform:uppercase;letter-spacing:.14em;font-size:.68rem;color:var(--muted);font-weight:700;margin-bottom:4px}
+  .stop strong{font-family:"Playfair Display",serif;font-size:1.32rem;display:block;line-height:1.15}
+  .stop p{margin:8px 0 0;font-size:.85rem;color:var(--ink-soft)}
+  .leg{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:0 2px;color:var(--muted);font-size:.72rem;font-weight:700;text-align:center;min-width:74px}
+  .leg .ico{font-size:1.15rem}
+  .leg .line{width:100%;height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 7px,transparent 7px 13px)}
+
+  /* ---------- CITY CARDS ---------- */
+  .cities{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .city{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);display:flex;flex-direction:column}
+  .city .ph{aspect-ratio:4/3;overflow:hidden;position:relative}
+  .city .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+  .city:hover .ph img{transform:scale(1.06)}
+  .city .pill{position:absolute;left:12px;top:12px;background:rgba(27,29,34,.78);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.06em;padding:5px 11px;border-radius:999px;backdrop-filter:blur(4px)}
+  .city .bd{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .city h3 span{display:block;font-family:"Noto Serif SC",serif;font-size:.8rem;color:var(--gold);letter-spacing:.3em;margin-top:2px;font-weight:600}
+  .city ul{margin:6px 0 0;padding:0;list-style:none;font-size:.86rem;color:var(--ink-soft)}
+  .city li{padding:3px 0 3px 16px;position:relative}
+  .city li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+
+  /* ---------- DAYS ---------- */
+  .jump{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
+  .jump a{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--card);border:1px solid var(--line);
+          font-weight:700;font-size:.85rem;color:var(--ink-soft);text-decoration:none;transition:all .2s}
+  .jump a:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .days{display:flex;flex-direction:column;gap:18px;position:relative}
+  .day{display:grid;grid-template-columns:92px 1fr;gap:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 6px 22px rgba(27,29,34,.06);scroll-margin-top:76px}
+  .day .rail{background:linear-gradient(180deg,#fff8ec,#f4ead4);border-right:1px solid var(--line);display:flex;flex-direction:column;align-items:center;padding:22px 6px;gap:8px;text-align:center}
+  .day .rail .gn{font-family:"Playfair Display",serif;font-weight:800;font-size:2.3rem;line-height:1;color:var(--red)}
+  .day .rail small{font-size:.62rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  .day .rail .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);margin-top:4px}
+  .day .main{padding:22px 26px 24px}
+  .day h3{margin-bottom:10px;font-size:1.3rem}
+  .pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+  .pill2{display:inline-flex;align-items:center;gap:7px;font-size:.78rem;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--jade-soft);color:var(--jade)}
+  .pill2.air{background:var(--gold-soft);color:#8a6420}
+  .pill2.rail{background:var(--red-soft);color:var(--red)}
+  .pill2.walk{background:#eef0f4;color:#4b5566}
+  .day .body{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:start}
+  .day .body.noimg{grid-template-columns:1fr}
+  .blocks{display:flex;flex-direction:column;gap:9px}
+  .blk{display:grid;grid-template-columns:92px 1fr;gap:12px;font-size:.92rem;color:var(--ink-soft)}
+  .blk b{color:var(--ink);font-size:.76rem;text-transform:uppercase;letter-spacing:.12em;padding-top:3px}
+  .blk.note{background:var(--paper);border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:8px 12px;margin-top:4px;font-size:.86rem}
+  .blk.note b{color:#8a6420}
+  .day .pic{aspect-ratio:4/3;border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+  .day .pic img{width:100%;height:100%;object-fit:cover}
+  .day .pic figcaption{position:absolute;bottom:0;left:0;right:0;padding:8px 12px;font-size:.68rem;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65));letter-spacing:.04em}
+  .day .pic{position:relative}
+
+  /* ---------- LOGISTICS ---------- */
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .lg{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 22px;box-shadow:0 6px 20px rgba(27,29,34,.05)}
+  .lg .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.3rem;margin-bottom:12px;background:var(--jade-soft)}
+  .lg:nth-child(2) .ic{background:var(--red-soft)} .lg:nth-child(3) .ic{background:var(--gold-soft)} .lg:nth-child(4) .ic{background:var(--jade-soft)}
+  .lg:nth-child(5) .ic{background:var(--red-soft)} .lg:nth-child(6) .ic{background:var(--gold-soft)}
+  .lg p{margin:6px 0 0;font-size:.88rem;color:var(--ink-soft)}
+
+  /* ---------- SERVICES ---------- */
+  .svc-wrap{display:grid;grid-template-columns:1.4fr .9fr;gap:20px;align-items:start}
+  .svc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+  .svc h3{margin-bottom:14px}
+  .svc ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+  .svc li{display:grid;grid-template-columns:24px 1fr;gap:10px;font-size:.9rem;color:var(--ink-soft)}
+  .tick{width:20px;height:20px;border-radius:50%;background:var(--jade);color:#fff;display:grid;place-items:center;font-size:.66rem;margin-top:2px}
+  .opt{background:var(--ink);color:#fff;border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+  .opt h3{color:#fff;margin-bottom:12px}
+  .opt p{color:rgba(255,255,255,.72);font-size:.86rem;margin:0 0 10px}
+  .opt ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:.88rem;color:rgba(255,255,255,.9)}
+  .opt li{padding-left:18px;position:relative}
+  .opt li::before{content:"＋";position:absolute;left:0;color:var(--gold);font-weight:700}
+
+  /* ---------- ALERTS ---------- */
+  .alerts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:26px}
+  .al{background:var(--card);border-radius:var(--radius);padding:22px;border:1px solid var(--line);border-top:4px solid var(--red);box-shadow:0 6px 20px rgba(27,29,34,.05)}
+  .al.warn{border-top-color:var(--gold)} .al.ok{border-top-color:var(--jade)}
+  .al h4{margin:0 0 10px;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800}
+  .al.red h4{color:var(--red)} .al.warn h4{color:#8a6420} .al.ok h4{color:var(--jade)}
+  .al ul{margin:0;padding:0;list-style:none;font-size:.87rem;color:var(--ink-soft);display:grid;gap:7px}
+  .al li{padding-left:15px;position:relative}
+  .al li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+  .checks{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;box-shadow:0 6px 20px rgba(27,29,34,.05)}
+  .checks h3{margin-bottom:12px}
+  .checks ol{margin:0;padding-left:20px;display:grid;gap:7px;font-size:.9rem;color:var(--ink-soft)}
+
+  /* ---------- ALT ---------- */
+  .alt{display:grid;grid-template-columns:1.5fr 1fr;gap:24px;align-items:center;background:linear-gradient(135deg,#22342f,#2e6b5a);color:#fff;border-radius:26px;padding:clamp(24px,4vw,40px);box-shadow:0 18px 46px rgba(46,107,90,.3)}
+  .alt h3{color:#fff;font-size:1.5rem;margin:10px 0 8px}
+  .alt p{color:rgba(255,255,255,.82);font-size:.92rem;margin:0}
+  .alt .big{font-family:"Noto Serif SC",serif;font-size:clamp(3rem,7vw,5rem);text-align:center;color:rgba(255,255,255,.18);line-height:1}
+
+  footer{background:var(--ink);color:rgba(255,255,255,.6);padding:34px 0 40px;font-size:.8rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center}
+  footer strong{color:#fff;font-family:"Playfair Display",serif;font-size:1rem;letter-spacing:.02em}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.city .ph img{transition:none}}
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width:1080px){
+    .cities{grid-template-columns:repeat(2,1fr)}
+    .grid3{grid-template-columns:repeat(2,1fr)}
+    .alerts{grid-template-columns:1fr}
+    .route{grid-template-columns:1fr 1fr;gap:12px}
+    .leg{display:none}
+  }
+  @media (max-width:820px){
+    .svc-wrap{grid-template-columns:1fr}
+    .day{grid-template-columns:64px 1fr}
+    .day .rail .gn{font-size:1.7rem}
+    .day .body{grid-template-columns:1fr}
+    .day .pic{order:-1}
+    .blk{grid-template-columns:1fr;gap:2px}
+    .alt{grid-template-columns:1fr}
+    .alt .big{display:none}
+    .hero{min-height:88vh}
+  }
+  @media (max-width:560px){
+    .cities{grid-template-columns:1fr}
+    .grid3{grid-template-columns:1fr}
+    .route{grid-template-columns:1fr}
+    .day{grid-template-columns:1fr}
+    .day .rail{flex-direction:row;justify-content:flex-start;gap:10px;padding:10px 16px;border-right:0;border-bottom:1px solid var(--line)}
+    .day .rail .dot{display:none}
+    .scroll-hint{display:none}
+  }
+  @media print{
+    .toc,.hero .cta-row,.scroll-hint{display:none}
+    .hero{min-height:auto;padding:60px 0 30px}
+    .reveal{opacity:1;transform:none}
+    .day,.city,.svc,.lg{box-shadow:none;break-inside:avoid}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="hero-top wrap">
+    <div class="brand"><span class="seal zh">旅</span> Cina · 2027</div>
+    <div class="brand" style="font-weight:600;letter-spacing:.12em;font-size:.74rem;opacity:.85">Bozza per Tour Operator</div>
+  </div>
+  <div class="hero-inner wrap">
+    <span class="kicker">Itinerario di gruppo · 10–12 partecipanti</span>
+    <h1>Cina classica<br>e <em>autentica</em></h1>
+    <p class="sub">14 giorni / 12 notti da Pechino a Shanghai — cultura millenaria, paesaggi di pietra e la Cina che corre. Con coordinatore italiano e accompagnatrice madrelingua.</p>
+    <div class="chips">
+      <span class="chip">🗓 14 giorni · 12 notti</span>
+      <span class="chip">🌤 Metà aprile · Ottobre</span>
+      <span class="chip">✈️ Open jaw PEK → PVG</span>
+      <span class="chip">🚄 1 treno AV · 2 voli interni</span>
+      <span class="chip">🏨 5 hotel 4–5★</span>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-solid" href="#itinerario">Giorno per giorno ↓</a>
+      <a class="btn btn-ghost" href="#servizi">Servizi da quotare</a>
+      <a class="btn btn-ghost" href="#note">Criticità &amp; periodi</a>
+    </div>
+  </div>
+  <div class="scroll-hint">scorri</div>
+</header>
+
+<!-- ============ NAV ============ -->
+<nav class="toc" aria-label="Indice">
+  <div class="wrap toc-in">
+    <a href="#rotta">Rotta</a>
+    <a href="#tappe">Le tappe</a>
+    <a href="#itinerario">Itinerario</a>
+    <a href="#logistica">Logistica</a>
+    <a href="#servizi">Servizi inclusi</a>
+    <a href="#note">Criticità e periodi</a>
+    <a href="#alternativa">Modulo alternativo</a>
+  </div>
+</nav>
+
+<!-- ============ ROTTA ============ -->
+<section id="rotta">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">La rotta</span>
+      <h2>Quattro basi, dodici notti</h2>
+      <p class="lead">Un solo spostamento al giorno, sempre al mattino. Nessun volo serale, nessun hotel diverso da un giorno all'altro.</p>
+    </div>
+    <div class="route reveal">
+      <div class="stop" data-zh="北京">
+        <span class="n">4</span>
+        <small>notti · G2–G5</small>
+        <strong>Pechino</strong>
+        <p>Città Proibita, Muraglia di Mutianyu, Tempio del Cielo</p>
+      </div>
+      <div class="leg"><span class="ico">🚄</span><span class="line"></span><span>treno AV · 4h30</span></div>
+      <div class="stop" data-zh="西安">
+        <span class="n">2</span>
+        <small>notti · G6–G7</small>
+        <strong>Xi'an</strong>
+        <p>Esercito di Terracotta, mura in bici, Quartiere Musulmano</p>
+      </div>
+      <div class="leg"><span class="ico">✈️</span><span class="line"></span><span>volo · 2h15</span></div>
+      <div class="stop" data-zh="桂林">
+        <span class="n">3</span>
+        <small>notti · G8–G10</small>
+        <strong>Guilin &amp; Yangshuo</strong>
+        <p>Crociera sul fiume Li, campagna, Xingping</p>
+      </div>
+      <div class="leg"><span class="ico">✈️</span><span class="line"></span><span>volo · 2h20</span></div>
+      <div class="stop" data-zh="上海">
+        <span class="n">3</span>
+        <small>notti · G11–G13</small>
+        <strong>Shanghai</strong>
+        <p>Bund, città vecchia, concessione francese, Pudong</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TAPPE ============ -->
+<section id="tappe" style="padding-top:0">
+  <div class="wrap">
+    <div class="cities">
+      <article class="city reveal">
+        <div class="ph"><span class="pill">4 notti</span><img src="img/forbidden-city.jpg" alt="Città Proibita vista dalla Collina di Carbone, Pechino"></div>
+        <div class="bd">
+          <h3>Pechino<span class="zh">北京</span></h3>
+          <ul>
+            <li>Piazza Tiananmen e Città Proibita</li>
+            <li>Grande Muraglia a Mutianyu</li>
+            <li>Hutong, tè e anatra laccata</li>
+          </ul>
+        </div>
+      </article>
+      <article class="city reveal">
+        <div class="ph"><span class="pill">2 notti</span><img src="img/xian-wall.jpg" alt="Mura di Xi'an"></div>
+        <div class="bd">
+          <h3>Xi'an<span class="zh">西安</span></h3>
+          <ul>
+            <li>Esercito di Terracotta</li>
+            <li>Mura cittadine in bicicletta</li>
+            <li>Street food del Quartiere Musulmano</li>
+          </ul>
+        </div>
+      </article>
+      <article class="city reveal">
+        <div class="ph"><span class="pill">3 notti</span><img src="img/li-river.jpg" alt="Fiume Li e le montagne carsiche, Guilin"></div>
+        <div class="bd">
+          <h3>Guilin &amp; Yangshuo<span class="zh">桂林 · 阳朔</span></h3>
+          <ul>
+            <li>Crociera 4★ sul fiume Li</li>
+            <li>Campagna dello Yulong in e-bike</li>
+            <li>Xingping e lo spettacolo sul fiume</li>
+          </ul>
+        </div>
+      </article>
+      <article class="city reveal">
+        <div class="ph"><span class="pill">3 notti</span><img src="img/lujiazui.jpg" alt="Skyline di Lujiazui e il Bund, Shanghai"></div>
+        <div class="bd">
+          <h3>Shanghai<span class="zh">上海</span></h3>
+          <ul>
+            <li>Bund e crociera sull'Huangpu</li>
+            <li>Giardino Yu e concessione francese</li>
+            <li>Shanghai Tower, 546 m</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ITINERARIO ============ -->
+<section id="itinerario" style="background:linear-gradient(180deg,#f6f0e4,#faf6ee)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Giorno per giorno</span>
+      <h2>L'itinerario, giorno 1 – 14</h2>
+      <p class="lead">Orari indicativi, verificati in fase di quotazione. Trasferimenti, attività, pasti e la nota pratica di ogni giornata.</p>
+    </div>
+    <div class="jump reveal" aria-label="Salta al giorno">
+      <a href="#g1">1</a><a href="#g2">2</a><a href="#g3">3</a><a href="#g4">4</a><a href="#g5">5</a><a href="#g6">6</a><a href="#g7">7</a>
+      <a href="#g8">8</a><a href="#g9">9</a><a href="#g10">10</a><a href="#g11">11</a><a href="#g12">12</a><a href="#g13">13</a><a href="#g14">14</a>
+    </div>
+
+    <div class="days">
+
+      <!-- G1 -->
+      <article class="day reveal" id="g1">
+        <div class="rail"><span class="gn">1</span><small>volo</small><span class="dot"></span></div>
+        <div class="main">
+          <h3>Italia → Pechino</h3>
+          <div class="pills"><span class="pill2 air">✈️ Volo diretto · ~10h30</span><span class="pill2 walk">🕘 Partenza pomeridiana</span></div>
+          <div class="body noimg">
+            <div class="blocks">
+              <div class="blk"><b>Partenza</b><span>Volo diretto dall'aeroporto italiano (es. FCO o MXP) nel pomeriggio; cena e pernottamento a bordo.</span></div>
+              <div class="blk note"><b>Nota</b><span>Briefing pre-partenza: documenti, abbigliamento, assicurazione, app Alipay/WeChat con carta internazionale. Il coordinatore viaggia con il gruppo dall'Italia.</span></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- G2 -->
+      <article class="day reveal" id="g2">
+        <div class="rail"><span class="gn">2</span><small>arrivo</small><span class="dot"></span></div>
+        <div class="main">
+          <h3>Arrivo a Pechino</h3>
+          <div class="pills"><span class="pill2">🚐 Aeroporto → hotel · 45–60 min</span></div>
+          <div class="body noimg">
+            <div class="blocks">
+              <div class="blk"><b>Mattina</b><span>Arrivo, formalità di ingresso, check-in anticipato concordato con l'hotel in Dongcheng.</span></div>
+              <div class="blk"><b>Pomeriggio</b><span>Riposo e prima camminata nel quartiere: hutong di Shichahai, lago Qianhai, Torre del Tamburo.</span></div>
+              <div class="blk"><b>Sera</b><span>Cena di benvenuto: ravioli jiaozi o hotpot mongolo. Rientro a piedi, a letto presto.</span></div>
+              <div class="blk note"><b>Nota</b><span>Giornata volutamente leggera contro il jet-lag (+7 h). L'accompagnatrice cinese aiuta con SIM/eSIM e pagamenti digitali.</span></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- G3 -->
+      <article class="day reveal" id="g3">
+        <div class="rail"><span class="gn">3</span><small>Pechino</small><span class="dot"></span></div>
+        <div class="main">
+          <h3>Tiananmen, Città Proibita, hutong</h3>
+          <div class="pills"><span class="pill2 walk">🚶 5–6 km a piedi</span><span class="pill2">🎫 Prenotazione nominale</span></div>
+          <div class="body">
+            <div class="blocks">
+              <div class="blk"><b>Mattina</b><span>Ore 08:30 ingresso a Piazza Tiananmen e Città Proibita con guida locale patentata (3–3,5 h). Passaporto obbligatorio.</span></div>
+              <div class="blk"><b>Pomeriggio</b><span>Parco Jingshan con belvedere sulla città, giro in risciò negli hutong e visita a una casa-cortile; tè pomeridiano.</span></div>
+              <div class="blk"><b>Sera</b><span>Cena libera. Rientro in van o con la metropolitana (fermata a 300 m dall'hotel).</span></div>
+              <div class="blk note"><b>Nota</b><span>La Città Proibita è chiusa il lunedì; biglietti con data fissa e capienza giornaliera — acquisto appena aperte le vendite.</span></div>
+            </div>
+            <figure class="pic"><img src="img/forbidden-city.jpg" alt="Città Proibita vista dall'alto"><figcaption>Città Proibita — 980 edifici, 72 ettari</figcaption></figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- G4 -->
+      <article class="day reveal" id="g4">
+        <div class="rail"><span class="gn">4</span><small>Pechino</small><span class="dot"></span></div>
+        <div class="main">
+          <h3>Grande Muraglia di Mutianyu</h3>
+          <div class="pills"><span class="pill2">🚐 70 km · 1h30 · partenza 07:30</span><span class="pill2 air">🎫 Cabinovia + slittino inclusi</span></div>
+          <div class="body">
+            <div class="blocks">
+              <div class="blk"><b>Mattina</b><span>Cabinovia, camminata tra 3–4 torri (2–3 h), discesa con lo slittino. Scarpe da ginnastica obbligatorie.</span></div>
+              <div class="blk"><b>Pranzo</b><span>Ristorante rustico ai piedi della Muraglia: trota alla griglia.</span></div>
+              <div class="blk"><b>Pomeriggio</b><span>Rientro in hotel per le 15:30; tempo libero (massaggio piedi facoltativo).</span></div>
+              <div class="blk"><b>Sera</b><span>Cena con anatra laccata di Pechino. Spettacolo acrobatico facoltativo.</span></div>
+              <div class="blk note"><b>Nota</b><span>Preferire i giorni infrasettimanali; evitare assolutamente la Golden Week (1–7 ottobre).</span></div>
+            </div>
+            <figure class="pic"><img src="img/mutianyu.jpg" alt="Grande Muraglia cinese"></figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- G5 -->
+      <article class="day reveal" id="g5">
+        <div class="rail"><span class="gn">5</span><small>Pechino</small><span class="dot"></span></div>
+        <div class="main">
+          <h3>Tempio del Cielo e Palazzo d'Estate</h3>
+          <div class="pills"><span class="pill2">🚐 1 h verso il Palazzo d'Estate</span></div>
+          <div class="body">
+            <div class="blocks">
+              <div class="blk"><b>Mattina</b><span>Tempio del Cielo ore 08:00 — parco della vita quotidiana: tai chi, danza, calligrafia; visita 2 h.</span></div>
+              <div class="blk"><b>Pomeriggio</b><span>Palazzo d'Estate (2 h; barca sul lago facoltativa). In alternativa distretto 798 di arte contemporanea.</span></div>
+              <div class="blk"><b>Sera</b><span>Cena libera; preparazione bagagli.</span></div>
+              <div class="blk note"><b>Nota</b><span>Domani treno AV: passaporti a portata di mano e bagagli pronti per le 07:15.</span></div>
+            </div>
+            <figure class="pic"><img src="img/temple-heaven.jpg" alt="Tempio del Cielo"><figcaption>Tempio del Cielo — 1420</figcaption></figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- G6 -->
+      <article class="day reveal" id="g6">
+        <div class="rail"><span class="gn">6</span><small>treno</small><span class="dot"></span></div>
+        <div class="main">
+          <h3>Pechino → Xi'an</h3>
+          <div class="pills"><span class="pill2 rail">🚄 Treno G · 4h15–5 h · 2ª classe</span><span class="pill2 walk">🚲 Mura in bicicletta</span></div>
+          <div class="body">
+            <div class="blocks">
+              <div class="blk"><b>Mattina</b><span>Trasferimento a Beijing West; treno alta velocità (posti prenotati in blocco). Pranzo al sacco a bordo.</span></div>
+              <div class="blk"><b>Pomeriggio</b><span>Arrivo a Xi'an North, hotel 4★ vicino al Campanile; Mura di Xi'an in bicicletta (14 km) al tramonto.</span></div>
+              <div class="blk"><b>Sera</b><span>Quartiere Musulmano: street food tra le lanterne — roujiamo, yangrou paomo.</span></div>
+              <div class="blk note"><b>Nota</b><span>I biglietti del treno sono in vendita ~15 giorni prima: acquistare il giorno del rilascio per posti consecutivi.</span></div>
+            </div>
+            <figure class="pic"><img src="img/xian-wall.jpg" alt="Mura di Xi'an"><figcaption>Mura di Xi'an — 14 km sul perimetro</figcaption></figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- G7 -->
+      <article class="day reveal" id="g7">
+        <div class="rail"><span class="gn">7</span><small>Xi'an</small><span class="dot"></span></div>
+        <div class="main">
+          <h3>Esercito di Terracotta</h3>
+          <div class="pills"><span class="pill2">🚐 Lintong · 40 km · 1 h · partenza 07:45</span><span class="pill2 air">🎫 Prenotazione nominativa</span></div>
+          <div class="body">
+            <div class="blocks">
+              <div class="blk"><b>Mattina</b><span>Esercito di Terracotta (fosse 1–2–3) con guida locale patentata, 2,5–3 h.</span></div>
+              <div class="blk"><b>Pranzo</b><span>Ristorante in zona: biao biao mian.</span></div>
+              <div class="blk"><b>Pomeriggio</b><span>Museo di Storia dello Shaanxi (prenotato) oppure Pagoda della Grande Oca Selvatica e tempio Daci'en.</span></div>
+              <div class="blk"><b>Sera</b><span>Cena-banchetto di ravioli; spettacolo in stile Tang facoltativo.</span></div>
+              <div class="blk note"><b>Nota</b><span>Lintong è molto affollata 09:30–15:00: l'ingresso all'apertura è la scelta migliore.</span></div>
+            </div>
+            <figure class="pic"><img src="img/terracotta.jpg" alt="Esercito di Terracotta"><figcaption>Fossa 1 — 6.000 guerrieri</figcaption></figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- G8 -->
+      <article class="day reveal" id="g8">
+        <div class="rail"><span class="gn">8</span><small>volo</small><span class="dot"></span></div>
+        <div class="main">
+          <h3>Xi'an → Guilin</h3>
+          <div class="pills"><span class="pill2 air">✈️ Volo diretto · ~2h15</span><span class="pill2 walk">🧳 Bagaglio 20 kg</span></div>
+          <div class="body noimg">
+            <div class="blocks">
+              <div class="blk"><b>Mattina</b><span>Volo diretto Xi'an → Guilin nella fascia 09:00–13:00; verificare l'operatività stagionale (alternative via Chongqing, Chengdu, Guangzhou).</span></div>
+              <div class="blk"><b>Pomeriggio</b><span>Arrivo, transfer 40 min; passeggiata lungo il fiume Li, Collina della Proboscide dell'Elefante e Pagode del Sole e della Luna al tramonto.</span></div>
+              <div class="blk"><b>Sera</b><span>Cucina del Guangxi: riso in bambù, crocchette di taro. Notte in hotel a Guilin.</span></div>
+              <div class="blk note"><b>Nota</b><span>Giornata di trasferimento, pomeriggio leggero. Bagaglio 20 kg a testa sui voli interni.</span></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- G9 -->
+      <article class="day reveal" id="g9">
+        <div class="rail"><span class="gn">9</span><small>crociera</small><span class="dot"></span></div>
+        <div class="main">
+          <h3>Crociera sul fiume Li → Yangshuo</h3>
+          <div class="pills"><span class="pill2">⛵ Crociera 4★ · 09:00–14:00</span><span class="pill2 air">🎭 Impression Liu Sanjie</span></div>
+          <div class="body">
+            <div class="blocks">
+              <div class="blk"><b>Mattina</b><span>Imbarco 08:30–10:00; crociera tra le montagne carsiche con pranzo a bordo incluso.</span></div>
+              <div class="blk"><b>Pomeriggio</b><span>Check-in a Yangshuo; riposo; passeggiata in West Street.</span></div>
+              <div class="blk"><b>Sera</b><span>"Impression Liu Sanjie", teatro naturale sul fiume (incluso; in caso di pioggia può essere spostato o rimborsato).</span></div>
+              <div class="blk note"><b>Nota</b><span>È il momento paesaggistico del viaggio: posti a prua per le foto.</span></div>
+            </div>
+            <figure class="pic"><img src="img/li-river.jpg" alt="Fiume Li"><figcaption>Fiume Li — 83 km tra karst e risaie</figcaption></figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- G10 -->
+      <article class="day reveal" id="g10">
+        <div class="rail"><span class="gn">10</span><small>Yangshuo</small><span class="dot"></span></div>
+        <div class="main">
+          <h3>Yangshuo: campagna, Yulong, Xingping</h3>
+          <div class="pills"><span class="pill2">🚲 E-bike · 15 km pianeggianti</span></div>
+          <div class="body">
+            <div class="blocks">
+              <div class="blk"><b>Mattina</b><span>E-bike lungo il fiume Yulong, zattera di bambù (1 h), campi di riso.</span></div>
+              <div class="blk"><b>Pomeriggio</b><span>Borgo antico di Xingping e la veduta della banconota da 20 yuan; corso di cucina facoltativo.</span></div>
+              <div class="blk"><b>Sera</b><span>Cena in riva al fiume: pesce alla birra, specialità di Yangshuo.</span></div>
+              <div class="blk note"><b>Nota</b><span>Guida locale per la giornata in campagna; crema solare e acqua.</span></div>
+            </div>
+            <figure class="pic"><img src="img/yangshuo.jpg" alt="Campagna di Yangshuo"><figcaption>Yangshuo — tra i fiumi Yulong e Li</figcaption></figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- G11 -->
+      <article class="day reveal" id="g11">
+        <div class="rail"><span class="gn">11</span><small>volo</small><span class="dot"></span></div>
+        <div class="main">
+          <h3>Yangshuo → Shanghai</h3>
+          <div class="pills"><span class="pill2 air">✈️ Volo ~2h20</span><span class="pill2 walk">🚶 Bund e Nanjing Road</span></div>
+          <div class="body noimg">
+            <div class="blocks">
+              <div class="blk"><b>Mattina</b><span>Partenza 08:30, Yangshuo → aeroporto di Guilin (1h30); volo per Shanghai nella fascia centrale della giornata.</span></div>
+              <div class="blk"><b>Pomeriggio</b><span>Transfer in hotel 4–5★ sul Bund; prima passeggiata sul Bund e Nanjing Road.</span></div>
+              <div class="blk"><b>Sera</b><span>Cena shanghaiese (xiaolongbao, pesce in salsa agrodolce) e crociera notturna sull'Huangpu.</span></div>
+              <div class="blk note"><b>Nota</b><span>Giornata lunga ma senza voli serali; cena non oltre le 20:30.</span></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- G12 -->
+      <article class="day reveal" id="g12">
+        <div class="rail"><span class="gn">12</span><small>Shanghai</small><span class="dot"></span></div>
+        <div class="main">
+          <h3>Città vecchia e concessione francese</h3>
+          <div class="pills"><span class="pill2 walk">🚶 Passeggiate brevi</span></div>
+          <div class="body noimg">
+            <div class="blocks">
+              <div class="blk"><b>Mattina</b><span>Giardino Yu e bazaar con guida locale patentata (2 h), poi zona del Tempio del Dio della Città.</span></div>
+              <div class="blk"><b>Pomeriggio</b><span>Concessione francese: Tianzifang, strade alberate di Wukang Road, caffè.</span></div>
+              <div class="blk"><b>Sera</b><span>Cena libera (suggerimento: cucina di Shanghai in Tianzifang).</span></div>
+              <div class="blk note"><b>Nota</b><span>Pomeriggio con passeggiate brevi; tempo per shopping e bancomat/cambio.</span></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- G13 -->
+      <article class="day reveal" id="g13">
+        <div class="rail"><span class="gn">13</span><small>Shanghai</small><span class="dot"></span></div>
+        <div class="main">
+          <h3>Museo, Pudong, cena d'addio</h3>
+          <div class="pills"><span class="pill2">🚐 Lujiazui</span><span class="pill2 air">🎫 Shanghai Tower · 118° piano</span></div>
+          <div class="body">
+            <div class="blocks">
+              <div class="blk"><b>Mattina</b><span>Museo di Shanghai (gratuito, prenotazione): bronzi e ceramiche, 2 h.</span></div>
+              <div class="blk"><b>Pomeriggio</b><span>Pudong: osservatorio della Shanghai Tower (546 m), 1h30; tempo libero a Lujiazui o Xintiandi.</span></div>
+              <div class="blk"><b>Sera</b><span>Cena d'addio; bagagli pronti per il transfer del mattino.</span></div>
+              <div class="blk note"><b>Nota</b><span>Giornata conclusiva tranquilla, con margine per gli ultimi acquisti.</span></div>
+            </div>
+            <figure class="pic"><img src="img/lujiazui.jpg" alt="Skyline di Pudong"><figcaption>Lujiazui — 546 m di Shanghai Tower</figcaption></figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- G14 -->
+      <article class="day reveal" id="g14">
+        <div class="rail"><span class="gn">14</span><small>volo</small><span class="dot"></span></div>
+        <div class="main">
+          <h3>Shanghai → Italia</h3>
+          <div class="pills"><span class="pill2 air">✈️ Volo diretto · ~12–13 h</span><span class="pill2">🚐 PVG · 50 min–1 h</span></div>
+          <div class="body noimg">
+            <div class="blocks">
+              <div class="blk"><b>Mattina</b><span>Transfer hotel → aeroporto PVG (~50 min–1 h); presentazione 3 h prima del volo.</span></div>
+              <div class="blk"><b>Volo</b><span>Diretto, arrivo in Italia in serata.</span></div>
+              <div class="blk note"><b>Nota</b><span>Check-in online del gruppo 24 h prima; l'accompagnatrice assiste fino all'imbarco.</span></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ LOGISTICA ============ -->
+<section id="logistica">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Logistica</span>
+      <h2>Pensata per un gruppo di 10–12</h2>
+      <p class="lead">Mezzi, bagagli, hotel e ritmo: le regole che tengono il viaggio comodo e prevedibile.</p>
+    </div>
+    <div class="grid3">
+      <div class="lg reveal"><div class="ic">🚐</div><h3>Minibus 22 posti</h3><p>Yutong T7 o King Long con autista dedicato e ampio vano bagagli. 14 occupanti (12 pax + coordinatore + accompagnatrice) e 12 trolley: gli 8 posti liberi assorbono i bagagli voluminosi.</p></div>
+      <div class="lg reveal"><div class="ic">🚄</div><h3>Treno AV Pechino–Xi'an</h3><p>2ª classe prenotata in blocco, posti consecutivi; upgrade 1ª classe opzionale. Bagagli solo sopra i sedili: valigie grandi nel portapacchi.</p></div>
+      <div class="lg reveal"><div class="ic">✈️</div><h3>Voli interni</h3><p>20 kg a testa; un solo volo al giorno, sempre nella fascia 09:00–13:00. Nessun volo notturno in tutto il programma.</p></div>
+      <div class="lg reveal"><div class="ic">🏨</div><h3>Hotel</h3><p>Uno per città, 5 strutture in tutto: doppie standard + 1 singola coordinatore, camere sullo stesso piano, check-in anticipato al giorno 2.</p></div>
+      <div class="lg reveal"><div class="ic">⏱</div><h3>Ritmo</h3><p>Spostamenti tra città solo al mattino (mai dopo le 16:00); non più di due giornate piene consecutive; giorni di volo seguiti da pomeriggi leggeri.</p></div>
+      <div class="lg reveal"><div class="ic">🛡</div><h3>Assistenza e guide</h3><p>Accompagnatrice madrelingua sempre con il gruppo; guida locale patentata in tutti i siti e musei che la richiedono per legge.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVIZI ============ -->
+<section id="servizi" style="background:linear-gradient(180deg,#faf6ee,#f5eee0)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Quotazione</span>
+      <h2>Servizi inclusi da quotare</h2>
+      <p class="lead">Tutto ciò che compone il pacchetto, più gli opzionali da listino separato.</p>
+    </div>
+    <div class="svc-wrap">
+      <div class="svc reveal">
+        <h3>Incluso nel programma</h3>
+        <ul>
+          <li><span class="tick">✓</span><span>Volo intercontinentale A/R open jaw (es. FCO/MXP → PEK; PVG → FCO/MXP), bagaglio incluso</span></li>
+          <li><span class="tick">✓</span><span>2 voli interni: Xi'an → Guilin; Guilin → Shanghai</span></li>
+          <li><span class="tick">✓</span><span>1 treno alta velocità Pechino → Xi'an, 2ª classe</span></li>
+          <li><span class="tick">✓</span><span>Minibus privato 22 posti con autista in tutti i trasferimenti e le escursioni</span></li>
+          <li><span class="tick">✓</span><span>12 notti in hotel 4–5★ con colazione, doppie (1 singola coordinatore)</span></li>
+          <li><span class="tick">✓</span><span>Pasti: 12 colazioni, 3 pranzi e 4 cene incluse (benvenuto, anatra laccata, banchetto ravioli, cena d'addio)</span></li>
+          <li><span class="tick">✓</span><span>Ingressi: Città Proibita, Jingshan, Mutianyu + funivia/slittino, Tempio del Cielo, Palazzo d'Estate, Mura di Xi'an (bici), Terracotta, Museo Shaanxi, crociera Li 4★, Impression Liu Sanjie, Giardino Yu, Museo di Shanghai, Shanghai Tower, crociera Huangpu</span></li>
+          <li><span class="tick">✓</span><span>Guide locali patentate: Pechino (G3–G5), Xi'an (G7), Guilin/Yangshuo (G9–G10), Shanghai (G11–G13)</span></li>
+          <li><span class="tick">✓</span><span>Coordinatore italiano + accompagnatrice cinese madrelingua, assistenza 24/7</span></li>
+          <li><span class="tick">✓</span><span>Assicurazione sanitaria di viaggio (annullamento da quotare a parte)</span></li>
+          <li><span class="tick">✓</span><span>Visto: non richiesto per cittadini italiani (esenzione 30 giorni — da verificare alla data di partenza)</span></li>
+          <li><span class="tick">✓</span><span>Materiali: programma dettagliato, briefing pre-partenza, numeri di emergenza, mappe offline</span></li>
+        </ul>
+      </div>
+      <aside class="opt reveal">
+        <h3>Opzionali a listino</h3>
+        <p>Da proporre come upgrade individuali o di gruppo:</p>
+        <ul>
+          <li>Spettacolo acrobatico (Pechino)</li>
+          <li>Spettacolo in stile Tang (Xi'an)</li>
+          <li>Massaggio cinese e cura dei piedi</li>
+          <li>Corso di cucina cinese (Yangshuo)</li>
+          <li>Upgrade 1ª classe sul treno AV</li>
+          <li>Barca al Palazzo d'Estate e sul lago</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CRITICITÀ ============ -->
+<section id="note">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Attenzione</span>
+      <h2>Criticità e periodi di alta affluenza</h2>
+    </div>
+    <div class="alerts">
+      <div class="al red reveal">
+        <h4>Da evitare</h4>
+        <ul>
+          <li><strong>Golden Week</strong> 1–7 ottobre: siti al collasso, prezzi in forte rialzo</li>
+          <li>Ponte del <strong>1–5 maggio</strong> e Qingming (inizio aprile): turismo interno altissimo</li>
+          <li><strong>Capodanno cinese 2027</strong> (6 febbraio; festività circa 31 gen–20 feb): chiusure e trasporti saturi</li>
+          <li>Luglio–agosto: caldo umido 35–40 °C e alta stagione interna</li>
+        </ul>
+      </div>
+      <div class="al ok reveal">
+        <h4>Finestre migliori</h4>
+        <ul>
+          <li><strong>15–28 aprile 2027</strong></li>
+          <li><strong>8–21 ottobre 2027</strong>, dopo la Golden Week</li>
+          <li>Clima mite, affluenza media, prezzi migliori</li>
+        </ul>
+      </div>
+      <div class="al warn reveal">
+        <h4>Punti da verificare a 90 giorni</h4>
+        <ul>
+          <li>Operatività del volo diretto <strong>Xi'an → Guilin</strong> (alternative via Chongqing/Chengdu/Guangzhou)</li>
+          <li>Esenzione visto 30 giorni per italiani</li>
+          <li>Prenotazioni nominali: Città Proibita, Terracotta, Museo di Shanghai</li>
+        </ul>
+      </div>
+    </div>
+    <div class="checks reveal">
+      <h3>Checklist operativa</h3>
+      <ol>
+        <li>Città Proibita: chiusa il lunedì, biglietti con data e capienza giornaliera — acquisto appena disponibili.</li>
+        <li>Terracotta: ingresso all'apertura, afflusso massimo 09:30–15:00.</li>
+        <li>Crociera sul Li: può essere accorciata o sospesa per allerta idrica o maltempo; Liu Sanjie rimborsabile se annullato.</li>
+        <li>Treno AV: biglietti in vendita ~15 giorni prima — acquistare al rilascio per posti consecutivi.</li>
+        <li>Pagamenti: Alipay/WeChat con carta internazionale + contanti per i piccoli esercizi e una carta fisica di riserva.</li>
+        <li>Mobilità: 5–8 km a piedi nei giorni-monumento (Città Proibita, Muraglia, Tempio del Cielo con scale) — segnalarlo all'iscrizione.</li>
+        <li>Bagagli sui voli interni: 20 kg a testa, power bank vietati in stiva.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ALTERNATIVA ============ -->
+<section id="alternativa" style="padding-top:0">
+  <div class="wrap">
+    <div class="alt reveal">
+      <div>
+        <span class="kicker" style="color:#f3d9a4">Modulo alternativo · facoltativo</span>
+        <h3>Al posto di Guilin/Yangshuo: Chengdu</h3>
+        <p>2 notti nella capitale del Sichuan: Base dei Panda, cucina piccante, Leshan. Da quotare a parte — richiede un volo interno in più e un ritmo leggermente più sostenuto.</p>
+      </div>
+      <div class="big zh">川</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><strong>Cina classica e autentica · 14 giorni / 12 notti</strong><br>Bozza di itinerario per Tour Operator e Agenzia Viaggi — parametri: metà aprile; arrivo Pechino, rientro Shanghai.</div>
+    <div style="max-width:40ch">Verificare disponibilità voli, treni, tariffe e normativa d'ingresso al momento della quotazione. Le immagini del documento sono illustrative.</div>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var els = document.querySelectorAll('.reveal');
+    if(!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('in')}); return; }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:.08, rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(e){io.observe(e)});
+  })();
+</script>
+</body>
+</html>
